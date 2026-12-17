@@ -3,7 +3,7 @@ Contributors: rajeshsingh520
 Tags: order again, re-order, cancel order, woocommerce cancel order, refund
 Requires at least: 3.0.1
 Tested up to: 7.2
-Stable tag: 1.3.4.46
+Stable tag: 1.3.4.47
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,8 @@ Order cancellation request / Refund request / Return order request. Repeat order
 == Description ==
 
 Replace WooCommerce cancel order button with order cancellation request button, here is what this plugin can do for you
+
+https://www.youtube.com/watch?v=5iABPcPudVI&rel=0 
 
 &#9989; You can enable an order refund request button based on the **order status**; this will replace the WooCommerce cancel order button
 &#9989; If you want to **replace the order cancellation button** with this order cancellation request button then activate this button on orders with status Pending and Failed
@@ -191,6 +193,9 @@ Yes. Both the Free and PRO versions are HPOS compatible.
 19. Auto refund in the customer wallet
 
 == Changelog ==
+
+= 1.3.4.47 =
+* Intro video
 
 = 1.3.4.46 =
 * Tested for WP 7.2
